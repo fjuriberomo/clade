@@ -1,0 +1,26 @@
+# Topology of the underlying net of cristobalite_dia with respect to G_max
+# crystal: G = F d -3 m:1 (No. 227)
+G_max: F d -3 m:1 (No. 227), Hall F 4d 2 3 -1d, point group m-3m
+MSE cell (mean edge = 1): a=2.3094 b=2.3094 c=2.3094 alpha=90.00 beta=90.00 gamma=90.00
+N = dia
+transitivity [v e f t] = [1 1 1 1]; density = 0.6495 vertices / unit volume
+natural tiling: 8[6^4] (strong rings up to 6)
+  tile 1: [6^4], 8 per cell
+  face 1: 6-ring, 16 per cell
+symmetry index |G_max|/|G| per vertex = 1
+
+Vertices
+  V1: Wyckoff 8b, site symmetry -43m, 4-c, x = [0.25, 0.25, 0.75], CS [4, 12, 24, 42, 64, 92, 124, 162, 204, 252], TD10 981
+Edges
+  E1: V1-V1, centre Wyckoff 16d, site symmetry .-3m, length 1.0
+
+Quotient graph in the primitive cell of G_max: 2 vertices, 4 edges
+Q_N = {12000, 1201-1, 12010, 12100}
+PERIODIC_GRAPH
+  ID cristobalite_dia_MSE_Fd-3m_227
+  EDGES
+       1    2     0   0   0
+       1    2     0   1  -1
+       1    2     0   1   0
+       1    2     1   0   0
+END

@@ -1,0 +1,76 @@
+data_N_Fd-3m_227_P1
+# Underlying net N of 'cristobalite_dia' obtained by deconstruction (Clade)
+# 2026-11-28T10:49:12
+# space group of the crystal G = F d -3 m:1 (No. 227)
+# all vertices (V#, Si) and edge centres (E#, O) of the conventional cell listed in P1
+# vertices_per_primitive_cell: 2
+# edges_per_primitive_cell: 4
+# coordination: (4)-c
+# genus: 3
+# periodicity: [3]
+# interpenetration: 1
+# candidate_RCSR: ['dia']
+# TD10: [981, 981]
+_cell_length_a 7.16000
+_cell_length_b 7.16000
+_cell_length_c 7.16000
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_space_group_name_H-M 'P 1'
+_space_group_name_H-M_alt 'P 1'
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+V1 Si 0.000000 0.000000 0.000000   # 4-c
+V2 Si 0.000000 0.500000 0.500000   # 4-c
+V3 Si 0.250000 0.250000 0.250000   # 4-c
+V4 Si 0.250000 0.750000 0.750000   # 4-c
+V5 Si 0.500000 0.000000 0.500000   # 4-c
+V6 Si 0.500000 0.500000 0.000000   # 4-c
+V7 Si 0.750000 0.250000 0.750000   # 4-c
+V8 Si 0.750000 0.750000 0.250000   # 4-c
+E1 O 0.875000 0.875000 0.125000
+E2 O 0.875000 0.125000 0.875000
+E3 O 0.125000 0.875000 0.875000
+E4 O 0.125000 0.125000 0.125000
+E5 O 0.875000 0.375000 0.625000
+E6 O 0.875000 0.625000 0.375000
+E7 O 0.125000 0.375000 0.375000
+E8 O 0.125000 0.625000 0.625000
+E9 O 0.375000 0.125000 0.375000
+E10 O 0.375000 0.375000 0.125000
+E11 O 0.375000 0.625000 0.875000
+E12 O 0.375000 0.875000 0.625000
+E13 O 0.625000 0.875000 0.375000
+E14 O 0.625000 0.125000 0.625000
+E15 O 0.625000 0.375000 0.875000
+E16 O 0.625000 0.625000 0.125000
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_2
+V1 V8 3.1004 1_445
+V1 V7 3.1004 1_454
+V1 V4 3.1004 1_544
+V1 V3 3.1004 1_555
+V2 V7 3.1004 1_455
+V2 V8 3.1004 1_455
+V2 V3 3.1004 1_555
+V2 V4 3.1004 1_555
+V3 V5 3.1004 1_555
+V3 V6 3.1004 1_555
+V4 V6 3.1004 1_556
+V4 V5 3.1004 1_565
+V5 V8 3.1004 1_545
+V5 V7 3.1004 1_555
+V6 V7 3.1004 1_554
+V6 V8 3.1004 1_555

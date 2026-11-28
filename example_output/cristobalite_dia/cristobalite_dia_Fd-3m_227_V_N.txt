@@ -1,0 +1,19 @@
+# V_N: vector representation of the quotient graph of cristobalite_dia
+# G = F d -3 m:1 (No. 227)
+# 2 vertices, 4 edges in the primitive cell; (4)-c; genus 3
+# Q_N = {12-10-1, 120-1-1, 120-10, 1200-1}
+# rows: p q u v w
+  1   2  -1   0  -1
+  1   2   0  -1  -1
+  1   2   0  -1   0
+  1   2   0   0  -1
+
+# Systre / CrystalNets input (.cgd):
+PERIODIC_GRAPH
+  ID cristobalite_dia_Fd-3m_227
+  EDGES
+       1    2    -1   0  -1
+       1    2     0  -1  -1
+       1    2     0  -1   0
+       1    2     0   0  -1
+END

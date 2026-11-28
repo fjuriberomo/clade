@@ -1,0 +1,212 @@
+{
+ "name": "MOF-5_IRMOF-1",
+ "space_group": "F m -3 m",
+ "space_group_number": 225,
+ "description": "Vector representation of the quotient graph Q_N = N/Z^3: one row (p q u v w) per edge from vertex p to vertex q translated by u a1 + v a2 + w a3 of the primitive cell.",
+ "primitive_basis_in_conventional_fractional": [
+  [
+   0.5,
+   0.0,
+   0.5
+  ],
+  [
+   0.0,
+   0.5,
+   0.5
+  ],
+  [
+   -0.5,
+   -0.0,
+   0.5
+  ]
+ ],
+ "primitive_cell_cartesian": [
+  [
+   12.916,
+   0.0,
+   12.916
+  ],
+  [
+   0.0,
+   12.916,
+   12.916
+  ],
+  [
+   -12.916,
+   0.0,
+   12.916
+  ]
+ ],
+ "conventional_cell": {
+  "a": 25.832,
+  "b": 25.832,
+  "c": 25.832,
+  "alpha": 90.0,
+  "beta": 90.0,
+  "gamma": 90.0
+ },
+ "n_vertices": 2,
+ "n_edges": 6,
+ "vector_representation": [
+  [
+   1,
+   2,
+   -1,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   -1,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   -1,
+   1,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   -1,
+   1
+  ],
+  [
+   1,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   0,
+   1
+  ]
+ ],
+ "vertices": [
+  {
+   "id": 1,
+   "degree": 6,
+   "orbit": 1,
+   "frac_primitive": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "coordination_sequence": [
+    6,
+    18,
+    38,
+    66,
+    102,
+    146,
+    198,
+    258,
+    326,
+    402
+   ]
+  },
+  {
+   "id": 2,
+   "degree": 6,
+   "orbit": 1,
+   "frac_primitive": [
+    0.75,
+    0.5,
+    0.25
+   ],
+   "coordination_sequence": [
+    6,
+    18,
+    38,
+    66,
+    102,
+    146,
+    198,
+    258,
+    326,
+    402
+   ]
+  }
+ ],
+ "invariants": {
+  "vertices_per_primitive_cell": 2,
+  "edges_per_primitive_cell": 6,
+  "coordination": "(6)-c",
+  "genus": 5,
+  "periodicity": [
+   3
+  ],
+  "interpenetration": 1,
+  "candidate_RCSR": [
+   "pcu"
+  ],
+  "TD10": [
+   1561,
+   1561
+  ]
+ },
+ "adjacency_matrix": [
+  [
+   0,
+   6
+  ],
+  [
+   6,
+   0
+  ]
+ ],
+ "minimal_cell": {
+  "description": "Quotient graph in the smallest translation cell of the net (barycentric placement, Systre-like); basis given in the crystal primitive basis.",
+  "basis_in_primitive_fractional": [
+   [
+    0.5,
+    0.0,
+    0.5
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -0.0,
+    -0.0,
+    1.0
+   ]
+  ],
+  "n_vertices": 1,
+  "n_edges": 3,
+  "vector_representation": [
+   [
+    1,
+    1,
+    1,
+    -1,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    0,
+    -1
+   ],
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ]
+ }
+}

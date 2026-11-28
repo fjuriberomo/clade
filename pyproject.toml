@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyclade"
+dynamic = ["version"]
+description = "Clade: crystal topology of framework (reticular) crystals from a CIF: van der Waals space, deconstruction, underlying net, quotient graph, Systre and local identification, maximum symmetry embedding, transitivity"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "Fernando J. Uribe-Romo"}, {name = "Jacob Furst"}]
+keywords = ["crystallography", "topology", "MOF", "COF", "zeolite", "reticular chemistry", "nets", "RCSR", "Systre"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Intended Audience :: Science/Research",
+]
+dependencies = [
+  "numpy>=1.24", "scipy>=1.10", "scikit-image>=0.21", "numba>=0.58", "gemmi>=0.6.5",
+  "spglib>=2.1", "networkx>=3.0", "matplotlib>=3.7", "flask>=2.3",
+]
+
+[project.scripts]
+pyclade = "pyclade.__main__:main"
+clade = "pyclade.__main__:main"
+
+[tool.setuptools]
+packages = ["pyclade"]
+
+[tool.setuptools.dynamic]
+version = {attr = "pyclade.__version__"}
+
+[tool.setuptools.package-data]
+pyclade = ["data/*", "static/*", "static/vendor/*"]

@@ -1,0 +1,27 @@
+[   0.0s] reading CIF
+[   0.0s] read 2 asymmetric sites -> 24 atoms in the conventional cell
+[   0.0s] space group F d -3 m:1 (No. 227), 192 operations incl. centring
+[   0.1s] 32 bonds perceived (AutoCN-style: Voronoi-Dirichlet faces, direct neighbours, solid angle >= 1.5% and d <= r_cov + r_cov + 0.75 A); coordination numbers: Si 4x8; O 2x16
+[   0.1s] bond-graph components by periodicity: {3: 1}
+[   0.1s] symmetry-compatible grid 24x24x24 (spacing 0.350 A)
+[   0.5s] S: vdW volume 249.2 A^3 (67.9% of cell); symmetry deviation of phi under G: 0.00e+00 A
+[   0.5s] vdWSur: area 196.1 A^2 per cell = 2457 m^2 g^-1 (framework mass 480.7 u per cell, density 2.175 g cm^-3); 7232 triangles; closed-mesh volume 254.8 A^3
+[   0.5s] separated non-bonded vdW contacts (0 voxels removed at contact necks)
+[   0.5s] deconstruction: periodic homotopic thinning of S ...
+[   0.6s] thinning converged after 5 sweeps; 88 skeleton voxels
+[   0.6s] raw skeleton graph: 8 vertices, 16 edges
+[   0.6s] homotopy certificate: chi(B) = -8 from the voxel solid, V - E = -8 from the strict skeleton graph: equal, the deconstruction is a homotopy equivalence; chi(van der Waals surface) = -16 per conventional cell
+[   0.6s] barycentric deconstruction: 0 finite inorganic SBU(s) per cell; 0 vertex identifications
+[   0.6s] simplification: 0 free ends collapsed, 0 short edges contracted, 0 small loops / 2-rings removed, 0 2-c vertices suppressed, 0 non-periodic pieces dropped
+[   0.6s] N: 8 vertices, 16 edges in the conventional cell
+[   0.6s] N retains 192/192 operations of G; 1 vertex orbit(s), 1 edge orbit(s)
+[   0.6s] primitive cell for Q_N: reduced (Lagrange-Gauss) primitive cell; basis (conventional fractional, columns) a1=[0.5, 0.0, 0.5] a2=[0.0, 0.5, 0.5] a3=[-0.5, -0.0, 0.5], origin [0.0, 0.0, 0.0]
+[   0.7s] identification (component 1): Q_N of the crystal -> One copy of the net -> Barycentric placement -> Minimal translation cell -> Canonical form (Systre key) -> Archive lookup => N = dia
+[   0.7s] local topology (component 1): TD10 = 981.0; 1x 4-c {6^6} => dia [agree]
+[   0.7s] Q_N: 2 vertices, 4 edges (primitive cell, 4 lattice points/conv. cell); genus 3; periodicity [3]; 1 interpenetrating cop(y/ies); N = dia
+[   0.7s] basis-independence check (random primitive cell + origin): passed - same vertices, edges, genus, coordination sequences, interpenetration
+[   0.7s] maximum-symmetry embedding: barycentric placement + automorphism group of N
+[   0.8s] G_max = F d -3 m:1 (No. 227); transitivity [1 1]; vertices: 8b (-43m, 4-c); edges: 16d (.-3m); |G_max|/|G| per vertex = 1
+[   1.1s] tiling: rings up to 6: tiling 8[6^4], transitivity [1 1 1 1]
+[   1.6s] rendering preview images
+[   3.1s] PDF report written: cristobalite_dia_Fd-3m_227_report.pdf

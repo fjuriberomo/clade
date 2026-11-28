@@ -1,0 +1,8 @@
+PERIODIC_GRAPH
+  ID cristobalite_dia_Fd-3m_227
+  EDGES
+       1    2    -1   0  -1
+       1    2     0  -1  -1
+       1    2     0  -1   0
+       1    2     0   0  -1
+END

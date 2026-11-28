@@ -1,0 +1,35 @@
+# Topology of the underlying net of silica_sodalite_sod with respect to G_max
+# crystal: G = I m -3 m (No. 229)
+G_max: I m -3 m (No. 229), Hall -I 4 2 3, point group m-3m
+MSE cell (mean edge = 1): a=2.8284 b=2.8284 c=2.8284 alpha=90.00 beta=90.00 gamma=90.00
+N = sod
+transitivity [v e f t] = [1 1 2 1]; density = 0.5303 vertices / unit volume
+natural tiling: 2[4^6.6^8] (strong rings up to 6)
+  tile 1: [4^6.6^8], 2 per cell
+  face 1: 4-ring, 6 per cell
+  face 2: 6-ring, 8 per cell
+symmetry index |G_max|/|G| per vertex = 1
+
+Vertices
+  V1: Wyckoff 12d, site symmetry -4m.2, 4-c, x = [0.25, 0.0, 0.5], CS [4, 10, 20, 34, 52, 74, 100, 130, 164, 202], TD10 791
+Edges
+  E1: V1-V1, centre Wyckoff 24h, site symmetry m.m2, length 1.0
+
+Quotient graph in the primitive cell of G_max: 6 vertices, 12 edges
+Q_N = {12100, 13000, 150-10, 16000, 24000, 2500-1, 26000, 34100, 35000, 36001, 45000, 46010}
+PERIODIC_GRAPH
+  ID silica_sodalite_sod_MSE_Im-3m_229
+  EDGES
+       1    2     1   0   0
+       1    3     0   0   0
+       1    5     0  -1   0
+       1    6     0   0   0
+       2    4     0   0   0
+       2    5     0   0  -1
+       2    6     0   0   0
+       3    4     1   0   0
+       3    5     0   0   0
+       3    6     0   0   1
+       4    5     0   0   0
+       4    6     0   1   0
+END

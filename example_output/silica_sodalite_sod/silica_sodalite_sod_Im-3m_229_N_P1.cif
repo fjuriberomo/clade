@@ -1,0 +1,96 @@
+data_N_Im-3m_229_P1
+# Underlying net N of 'silica_sodalite_sod' obtained by deconstruction (Clade)
+# 2026-11-28T10:49:07
+# space group of the crystal G = I m -3 m (No. 229)
+# all vertices (V#, Si) and edge centres (E#, O) of the conventional cell listed in P1
+# vertices_per_primitive_cell: 6
+# edges_per_primitive_cell: 12
+# coordination: (4)-c
+# genus: 7
+# periodicity: [3]
+# interpenetration: 1
+# candidate_RCSR: ['sod']
+# TD10: [791, 791, 791, 791, 791, 791]
+_cell_length_a 8.90000
+_cell_length_b 8.90000
+_cell_length_c 8.90000
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_space_group_name_H-M 'P 1'
+_space_group_name_H-M_alt 'P 1'
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+V1 Si 0.000000 0.250000 0.500000   # 4-c
+V2 Si 0.000000 0.500000 0.250000   # 4-c
+V3 Si 0.000000 0.500000 0.750000   # 4-c
+V4 Si 0.000000 0.750000 0.500000   # 4-c
+V5 Si 0.250000 0.000000 0.500000   # 4-c
+V6 Si 0.250000 0.500000 0.000000   # 4-c
+V7 Si 0.500000 0.000000 0.250000   # 4-c
+V8 Si 0.500000 0.000000 0.750000   # 4-c
+V9 Si 0.500000 0.250000 0.000000   # 4-c
+V10 Si 0.500000 0.750000 0.000000   # 4-c
+V11 Si 0.750000 0.000000 0.500000   # 4-c
+V12 Si 0.750000 0.500000 0.000000   # 4-c
+E1 O 0.875000 0.125000 0.500000
+E2 O 0.000000 0.375000 0.375000
+E3 O 0.000000 0.375000 0.625000
+E4 O 0.125000 0.125000 0.500000
+E5 O 0.875000 0.500000 0.125000
+E6 O 0.125000 0.500000 0.125000
+E7 O 0.000000 0.625000 0.375000
+E8 O 0.000000 0.625000 0.625000
+E9 O 0.875000 0.500000 0.875000
+E10 O 0.125000 0.500000 0.875000
+E11 O 0.875000 0.875000 0.500000
+E12 O 0.125000 0.875000 0.500000
+E13 O 0.375000 0.000000 0.375000
+E14 O 0.375000 0.000000 0.625000
+E15 O 0.375000 0.375000 0.000000
+E16 O 0.375000 0.625000 0.000000
+E17 O 0.500000 0.875000 0.125000
+E18 O 0.500000 0.125000 0.125000
+E19 O 0.625000 0.000000 0.375000
+E20 O 0.625000 0.000000 0.625000
+E21 O 0.500000 0.875000 0.875000
+E22 O 0.500000 0.125000 0.875000
+E23 O 0.625000 0.375000 0.000000
+E24 O 0.625000 0.625000 0.000000
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_2
+V1 V11 3.1466 1_455
+V1 V2 3.1466 1_555
+V1 V3 3.1466 1_555
+V1 V5 3.1466 1_555
+V2 V12 3.1466 1_455
+V2 V6 3.1466 1_555
+V2 V4 3.1466 1_555
+V3 V4 3.1466 1_555
+V3 V12 3.1466 1_456
+V3 V6 3.1466 1_556
+V4 V11 3.1466 1_465
+V4 V5 3.1466 1_565
+V5 V7 3.1466 1_555
+V5 V8 3.1466 1_555
+V6 V9 3.1466 1_555
+V6 V10 3.1466 1_555
+V7 V10 3.1466 1_545
+V7 V9 3.1466 1_555
+V7 V11 3.1466 1_555
+V8 V11 3.1466 1_555
+V8 V10 3.1466 1_546
+V8 V9 3.1466 1_556
+V9 V12 3.1466 1_555
+V10 V12 3.1466 1_555

@@ -1,0 +1,389 @@
+{
+ "symbol": "F d -3 m:1",
+ "short": "Fd-3m",
+ "number": 227,
+ "hall": "F 4d 2 3 -1d",
+ "point_group": "m-3m",
+ "n_ops_per_lattice_point": 48,
+ "cell": {
+  "a": 2.3094010767585034,
+  "b": 2.3094010767585034,
+  "c": 2.3094010767585034,
+  "alpha": 90.0,
+  "beta": 90.0,
+  "gamma": 90.0
+ },
+ "cell_note": "maximum-symmetry (barycentric) embedding, scaled to mean edge length = 1",
+ "vertices_per_cell": 8,
+ "edges_per_cell": 16,
+ "transitivity": [
+  1,
+  1
+ ],
+ "density": 0.6495190528383287,
+ "edge_length_range": [
+  1.0,
+  1.0000000000000002
+ ],
+ "vertex_orbits": [
+  {
+   "orbit": 1,
+   "wyckoff": "8b",
+   "site_symmetry": "-43m",
+   "coordination": 4,
+   "frac": [
+    0.25,
+    0.25,
+    0.75
+   ],
+   "cs": [
+    4,
+    12,
+    24,
+    42,
+    64,
+    92,
+    124,
+    162,
+    204,
+    252
+   ],
+   "td10": 981
+  }
+ ],
+ "edge_orbits": [
+  {
+   "orbit": 1,
+   "wyckoff": "16d",
+   "site_symmetry": ".-3m",
+   "length": 1.0,
+   "vertices": [
+    "V1",
+    "V1"
+   ],
+   "center": [
+    0.125,
+    0.375,
+    0.875
+   ]
+  }
+ ],
+ "symmetry_index_vs_G": 1.0,
+ "Q_vertices": 2,
+ "Q_edges": 4,
+ "vector_representation": [
+  [
+   1,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   1,
+   -1
+  ],
+  [
+   1,
+   2,
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   2,
+   1,
+   0,
+   0
+  ]
+ ],
+ "tiling": {
+  "f": 1,
+  "t": 1,
+  "faces": [
+   {
+    "orbit": 1,
+    "ring_size": 6,
+    "per_cell": 16
+   }
+  ],
+  "tiles": [
+   {
+    "orbit": 1,
+    "per_cell": 8,
+    "faces": {
+     "6": 4
+    },
+    "symbol": "[6^4]"
+   }
+  ],
+  "tiling_symbol": "8[6^4]",
+  "v": 1,
+  "e": 1,
+  "ok": true,
+  "max_ring": 6,
+  "strong_ring_sizes": {
+   "6": 16
+  }
+ },
+ "transitivity4": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "identification": {
+  "component": 1,
+  "steps": [
+   {
+    "step": "Q_N of the crystal",
+    "text": "2 vertices and 4 edges in the chosen primitive cell of the crystal (labels in its basis a1, a2, a3)."
+   },
+   {
+    "step": "One copy of the net",
+    "text": "3-periodic. The cycle labels generate the whole lattice: one copy, labels unchanged up to a basis of rank 3.",
+    "matrix": {
+     "name": "L (rows = basis of the net's lattice, in a1 a2 a3)",
+     "value": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "-1"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ]
+    }
+   },
+   {
+    "step": "Barycentric placement",
+    "text": "Every vertex placed at the centre of gravity of its neighbours (exact rational coordinates). Stable: no two vertices coincide."
+   },
+   {
+    "step": "Minimal translation cell",
+    "text": "No extra translations: the cell of the net equals the crystal's primitive cell (for this copy).",
+    "matrix": {
+     "name": "P_min (rows = minimal basis, in the basis of the previous step)",
+     "value": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ]
+    }
+   },
+   {
+    "step": "Canonical form (Systre key)",
+    "text": "48 candidate bases tried (ordered sets of 3 independent edge vectors at a vertex, or along a chain when no vertex has 3 independent edges); the lexicographically smallest breadth-first edge list starts at vertex 1 of the minimal graph. Vertices are renumbered in visiting order and edge labels are rewritten in the lattice basis spanned by the shifts.",
+    "key": "3 1 2 0 0 0 1 2 0 0 1 1 2 0 1 0 1 2 1 0 0"
+   },
+   {
+    "step": "Archive lookup",
+    "text": "Key found: N = dia (RCSR (Systre archive))."
+   }
+  ],
+  "name": "dia",
+  "key": "3 1 2 0 0 0 1 2 0 0 1 1 2 0 1 0 1 2 1 0 0",
+  "ok": true,
+  "correspondence": {
+   "T": [
+    [
+     "0",
+     "0",
+     "-1"
+    ],
+    [
+     "1",
+     "0",
+     "-1"
+    ],
+    [
+     "1",
+     "-1",
+     "0"
+    ]
+   ],
+   "T_integer": true,
+   "det_T": "1",
+   "vertices": [
+    {
+     "crystal": 1,
+     "minimal": 1,
+     "canonical": 1
+    },
+    {
+     "crystal": 2,
+     "minimal": 2,
+     "canonical": 2
+    }
+   ],
+   "edges": [
+    {
+     "crystal": [
+      1,
+      2,
+      0,
+      0,
+      0
+     ],
+     "canonical": [
+      1,
+      2,
+      0,
+      0,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "crystal": [
+      1,
+      2,
+      0,
+      1,
+      -1
+     ],
+     "canonical": [
+      1,
+      2,
+      0,
+      1,
+      0
+     ],
+     "ok": true
+    },
+    {
+     "crystal": [
+      1,
+      2,
+      0,
+      1,
+      0
+     ],
+     "canonical": [
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     "ok": true
+    },
+    {
+     "crystal": [
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     "canonical": [
+      1,
+      2,
+      0,
+      0,
+      0
+     ],
+     "ok": true
+    }
+   ],
+   "all_edges_mapped": true,
+   "note": "Row-vector convention: a lattice vector t (crystal primitive basis) has coordinates t T in the canonical basis; |det T| = number of canonical cells per crystal primitive cell. Rational entries appear only for interpenetrated nets (translations that exchange copies). Each crystal edge is mapped with the label of the kept copy plus the shifts of its end vertices."
+  },
+  "local": {
+   "classes": [
+    {
+     "cs": [
+      4,
+      12,
+      24,
+      42,
+      64,
+      92,
+      124,
+      162,
+      204,
+      252
+     ],
+     "td10": 981,
+     "ps": "6^6",
+     "degree": 4,
+     "count": 1
+    }
+   ],
+   "signature": "1x[4 12 24 42 64 92 124 162 204 252]{6^6}",
+   "signature_cs": "1x[4 12 24 42 64 92 124 162 204 252]",
+   "td10": 981.0,
+   "dimension": 3,
+   "method": "coordination sequences to 10 shells + point symbols, matched against the RCSR archive (ToposPro approach; independent implementation)",
+   "matches": [
+    "dia"
+   ],
+   "matches_cs": [
+    "dia"
+   ],
+   "reference_nets": 2930,
+   "name": "dia",
+   "status": "agree",
+   "text": "Both methods give N = dia."
+  },
+  "collisions": 0,
+  "canonical_edges": [
+   [
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    2,
+    1,
+    0,
+    0
+   ]
+  ],
+  "n_vertices": 2,
+  "n_edges": 4,
+  "dimension": 3
+ },
+ "net_name": "dia"
+}

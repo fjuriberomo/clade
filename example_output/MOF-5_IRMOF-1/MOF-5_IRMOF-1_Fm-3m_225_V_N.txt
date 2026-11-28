@@ -1,0 +1,33 @@
+# V_N: vector representation of the quotient graph of MOF-5_IRMOF-1
+# G = F m -3 m (No. 225)
+# 2 vertices, 6 edges in the primitive cell; (6)-c; genus 5
+# Q_N = {12-100, 12-101, 12-110, 120-11, 12000, 12001}
+# rows: p q u v w
+  1   2  -1   0   0
+  1   2  -1   0   1
+  1   2  -1   1   0
+  1   2   0  -1   1
+  1   2   0   0   0
+  1   2   0   0   1
+
+# Systre / CrystalNets input (.cgd):
+PERIODIC_GRAPH
+  ID MOF-5_IRMOF-1_Fm-3m_225
+  EDGES
+       1    2    -1   0   0
+       1    2    -1   0   1
+       1    2    -1   1   0
+       1    2     0  -1   1
+       1    2     0   0   0
+       1    2     0   0   1
+END
+
+# Minimal translation cell of the net: 1 vertices, 3 edges
+# Q_N(min) = {111-10, 1110-1, 11100}
+PERIODIC_GRAPH
+  ID MOF-5_IRMOF-1_Fm-3m_225_minimal
+  EDGES
+       1    1     1  -1   0
+       1    1     1   0  -1
+       1    1     1   0   0
+END

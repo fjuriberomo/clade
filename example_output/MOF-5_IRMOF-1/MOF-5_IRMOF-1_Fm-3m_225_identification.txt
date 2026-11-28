@@ -1,0 +1,54 @@
+Identification of the underlying net of MOF-5_IRMOF-1 (G = F m -3 m (No. 225))
+Method: Systre canonical key (Delgado-Friedrichs & O'Keeffe 2003), RCSR archive from Gavrog/Systre.
+
+=== Component 1: N = pcu
+1. Q_N of the crystal: 2 vertices and 6 edges in the chosen primitive cell of the crystal (labels in its basis a1, a2, a3).
+2. One copy of the net: 3-periodic. The cycle labels generate the whole lattice: one copy, labels unchanged up to a basis of rank 3.
+   L (rows = basis of the net's lattice, in a1 a2 a3):
+          1      -1       1
+          0       1       0
+          0       0       1
+3. Barycentric placement: Every vertex placed at the centre of gravity of its neighbours (exact rational coordinates). Stable: no two vertices coincide.
+4. Minimal translation cell: The net has 1 extra translation(s) not in the crystal lattice; the cell is reduced 2x to 1 vertices / 3 edges.
+   P_min (rows = minimal basis, in the basis of the previous step):
+        1/2     1/2       0
+          0       1       0
+          0       0       1
+5. Canonical form (Systre key): 48 candidate bases tried (ordered sets of 3 independent edge vectors at a vertex, or along a chain when no vertex has 3 independent edges); the lexicographically smallest breadth-first edge list starts at vertex 1 of the minimal graph. Vertices are renumbered in visiting order and edge labels are rewritten in the lattice basis spanned by the shifts.
+   Systre key: 3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1
+6. Archive lookup: Key found: N = pcu (RCSR (Systre archive)).
+
+--- Local topology (coordination sequences + point symbols; ToposPro approach)
+   TD10 = 1561.0; reference: 2930 RCSR nets
+   1 x 6-c vertex  point symbol {4^12.6^3}  CS = 6 18 38 66 102 146 198 258 326 402  (TD10 = 1561)
+   CS + point symbol match: pcu
+   CS only match:           pcu, smd, sxd, tfs, vng
+--- Comparison of the two methods
+   Systre (global topology, canonical key of Q_N): N = pcu
+   Local (coordination sequences, point symbols):  N = pcu
+   Both methods give N = pcu.
+
+Change of basis T (crystal primitive basis -> canonical basis, row vectors):
+          0      -1      -1
+          1       0      -1
+          0       1      -1
+   det T = -2
+Vertices (crystal Q_N -> minimal cell -> canonical number):
+      1 ->    1 ->    1
+      2 ->    1 ->    1
+Edges  p q u v w (crystal Q_N)  ->  p q u v w (canonical Q_N = RCSR key):
+     1   2  -1   0   0   ->     1   1   0   0   1
+     1   2  -1   0   1   ->     1   1   0   1   0
+     1   2  -1   1   0   ->     1   1   1   0   0
+     1   2   0  -1   1   ->     1   1  -1   0   0
+     1   2   0   0   0   ->     1   1   0  -1   0
+     1   2   0   0   1   ->     1   1   0   0  -1
+All crystal edges map onto canonical edges: True
+Row-vector convention: a lattice vector t (crystal primitive basis) has coordinates t T in the canonical basis; |det T| = number of canonical cells per crystal primitive cell. Rational entries appear only for interpenetrated nets (translations that exchange copies). Each crystal edge is mapped with the label of the kept copy plus the shifts of its end vertices.
+
+=== The same canonical graph from the maximum-symmetry embedding (G_max = P m -3 m)
+Systre key from the MSE quotient graph: 3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1  (N = pcu)
+Change of basis T_MSE (primitive basis of G_max -> canonical basis):
+          0       0      -1
+          0      -1       0
+         -1       0       0

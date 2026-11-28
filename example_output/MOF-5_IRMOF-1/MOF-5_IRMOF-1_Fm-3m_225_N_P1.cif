@@ -1,0 +1,92 @@
+data_N_Fm-3m_225_P1
+# Underlying net N of 'MOF-5_IRMOF-1' obtained by deconstruction (Clade)
+# 2026-11-28T10:49:02
+# space group of the crystal G = F m -3 m (No. 225)
+# all vertices (V#, Si) and edge centres (E#, O) of the conventional cell listed in P1
+# vertices_per_primitive_cell: 2
+# edges_per_primitive_cell: 6
+# coordination: (6)-c
+# genus: 5
+# periodicity: [3]
+# interpenetration: 1
+# candidate_RCSR: ['pcu']
+# TD10: [1561, 1561]
+_cell_length_a 25.83200
+_cell_length_b 25.83200
+_cell_length_c 25.83200
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_space_group_name_H-M 'P 1'
+_space_group_name_H-M_alt 'P 1'
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+V1 Si 0.250000 0.250000 0.250000   # 6-c
+V2 Si 0.250000 0.250000 0.750000   # 6-c
+V3 Si 0.250000 0.750000 0.250000   # 6-c
+V4 Si 0.250000 0.750000 0.750000   # 6-c
+V5 Si 0.750000 0.250000 0.250000   # 6-c
+V6 Si 0.750000 0.250000 0.750000   # 6-c
+V7 Si 0.750000 0.750000 0.250000   # 6-c
+V8 Si 0.750000 0.750000 0.750000   # 6-c
+E1 O 0.000000 0.250000 0.250000
+E2 O 0.000000 0.250000 0.750000
+E3 O 0.000000 0.750000 0.250000
+E4 O 0.000000 0.750000 0.750000
+E5 O 0.250000 0.000000 0.750000
+E6 O 0.250000 0.500000 0.250000
+E7 O 0.250000 0.000000 0.250000
+E8 O 0.250000 0.250000 0.500000
+E9 O 0.250000 0.250000 0.000000
+E10 O 0.250000 0.500000 0.750000
+E11 O 0.250000 0.750000 0.000000
+E12 O 0.250000 0.750000 0.500000
+E13 O 0.500000 0.250000 0.250000
+E14 O 0.500000 0.250000 0.750000
+E15 O 0.500000 0.750000 0.250000
+E16 O 0.500000 0.750000 0.750000
+E17 O 0.750000 0.000000 0.250000
+E18 O 0.750000 0.500000 0.750000
+E19 O 0.750000 0.000000 0.750000
+E20 O 0.750000 0.250000 0.000000
+E21 O 0.750000 0.250000 0.500000
+E22 O 0.750000 0.500000 0.250000
+E23 O 0.750000 0.750000 0.500000
+E24 O 0.750000 0.750000 0.000000
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_2
+V1 V5 12.9160 1_455
+V2 V6 12.9160 1_455
+V3 V7 12.9160 1_455
+V4 V8 12.9160 1_455
+V2 V4 12.9160 1_545
+V3 V1 12.9160 1_555
+V1 V3 12.9160 1_545
+V1 V2 12.9160 1_555
+V1 V2 12.9160 1_554
+V2 V4 12.9160 1_555
+V3 V4 12.9160 1_554
+V3 V4 12.9160 1_555
+V1 V5 12.9160 1_555
+V2 V6 12.9160 1_555
+V3 V7 12.9160 1_555
+V4 V8 12.9160 1_555
+V5 V7 12.9160 1_545
+V8 V6 12.9160 1_555
+V6 V8 12.9160 1_545
+V5 V6 12.9160 1_554
+V5 V6 12.9160 1_555
+V5 V7 12.9160 1_555
+V7 V8 12.9160 1_555
+V7 V8 12.9160 1_554

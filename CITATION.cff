@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Clade, please cite it as below."
+title: "Clade (pyclade): crystal topology of framework crystals"
+version: 2.1.0
+date-released: 2026-11-28
+license: Apache-2.0
+authors:
+  - family-names: Uribe-Romo
+    given-names: Fernando J.
+    affiliation: University of Central Florida
+  - family-names: Furst
+    given-names: Jacob
+    affiliation: University of Central Florida
+keywords: [crystallography, topology, reticular chemistry, MOF, COF, nets]

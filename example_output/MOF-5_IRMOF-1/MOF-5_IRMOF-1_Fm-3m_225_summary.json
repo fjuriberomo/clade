@@ -1,0 +1,935 @@
+{
+ "name": "MOF-5_IRMOF-1",
+ "space_group": "F m -3 m",
+ "space_group_number": 225,
+ "sg_tag": "Fm-3m_225",
+ "cell": {
+  "a": 25.832,
+  "b": 25.832,
+  "c": 25.832,
+  "alpha": 90.0,
+  "beta": 90.0,
+  "gamma": 90.0
+ },
+ "cell_volume": 17237.492730368,
+ "cell_matrix": [
+  [
+   25.832,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   25.832,
+   -0.0
+  ],
+  [
+   0.0,
+   0.0,
+   25.832
+  ]
+ ],
+ "n_atoms": 424,
+ "crystal_bond_periodicity": 3,
+ "grid": [
+  74,
+  74,
+  74
+ ],
+ "spacing": 0.35,
+ "vdw_volume": 3342.4802795031787,
+ "vdw_volume_mesh": 3372.585903367606,
+ "packing_fraction": 0.19390756717272423,
+ "void_fraction": 0.8060924328272758,
+ "vdw_surface_area": 3701.131884248319,
+ "vdw_surface_area_m2_g": 3618.9393571314126,
+ "framework_mass_per_cell": 6158.91424,
+ "density_g_cm3": 0.5933065721490818,
+ "vdw_surface_area_per_volume_m2_cm3": 2147.14050479504,
+ "net_name": "pcu",
+ "identification": [
+  {
+   "component": 1,
+   "steps": [
+    {
+     "step": "Q_N of the crystal",
+     "text": "2 vertices and 6 edges in the chosen primitive cell of the crystal (labels in its basis a1, a2, a3)."
+    },
+    {
+     "step": "One copy of the net",
+     "text": "3-periodic. The cycle labels generate the whole lattice: one copy, labels unchanged up to a basis of rank 3.",
+     "matrix": {
+      "name": "L (rows = basis of the net's lattice, in a1 a2 a3)",
+      "value": [
+       [
+        "1",
+        "-1",
+        "1"
+       ],
+       [
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "step": "Barycentric placement",
+     "text": "Every vertex placed at the centre of gravity of its neighbours (exact rational coordinates). Stable: no two vertices coincide."
+    },
+    {
+     "step": "Minimal translation cell",
+     "text": "The net has 1 extra translation(s) not in the crystal lattice; the cell is reduced 2x to 1 vertices / 3 edges.",
+     "matrix": {
+      "name": "P_min (rows = minimal basis, in the basis of the previous step)",
+      "value": [
+       [
+        "1/2",
+        "1/2",
+        "0"
+       ],
+       [
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "step": "Canonical form (Systre key)",
+     "text": "48 candidate bases tried (ordered sets of 3 independent edge vectors at a vertex, or along a chain when no vertex has 3 independent edges); the lexicographically smallest breadth-first edge list starts at vertex 1 of the minimal graph. Vertices are renumbered in visiting order and edge labels are rewritten in the lattice basis spanned by the shifts.",
+     "key": "3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1"
+    },
+    {
+     "step": "Archive lookup",
+     "text": "Key found: N = pcu (RCSR (Systre archive))."
+    }
+   ],
+   "name": "pcu",
+   "key": "3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1",
+   "ok": true,
+   "correspondence": {
+    "T": [
+     [
+      "0",
+      "-1",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "1",
+      "-1"
+     ]
+    ],
+    "T_integer": true,
+    "det_T": "-2",
+    "vertices": [
+     {
+      "crystal": 1,
+      "minimal": 1,
+      "canonical": 1
+     },
+     {
+      "crystal": 2,
+      "minimal": 1,
+      "canonical": 1
+     }
+    ],
+    "edges": [
+     {
+      "crystal": [
+       1,
+       2,
+       -1,
+       0,
+       0
+      ],
+      "canonical": [
+       1,
+       1,
+       0,
+       0,
+       1
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       2,
+       -1,
+       0,
+       1
+      ],
+      "canonical": [
+       1,
+       1,
+       0,
+       1,
+       0
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       2,
+       -1,
+       1,
+       0
+      ],
+      "canonical": [
+       1,
+       1,
+       1,
+       0,
+       0
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       2,
+       0,
+       -1,
+       1
+      ],
+      "canonical": [
+       1,
+       1,
+       -1,
+       0,
+       0
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       2,
+       0,
+       0,
+       0
+      ],
+      "canonical": [
+       1,
+       1,
+       0,
+       -1,
+       0
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       2,
+       0,
+       0,
+       1
+      ],
+      "canonical": [
+       1,
+       1,
+       0,
+       0,
+       -1
+      ],
+      "ok": true
+     }
+    ],
+    "all_edges_mapped": true,
+    "note": "Row-vector convention: a lattice vector t (crystal primitive basis) has coordinates t T in the canonical basis; |det T| = number of canonical cells per crystal primitive cell. Rational entries appear only for interpenetrated nets (translations that exchange copies). Each crystal edge is mapped with the label of the kept copy plus the shifts of its end vertices."
+   },
+   "local": {
+    "classes": [
+     {
+      "cs": [
+       6,
+       18,
+       38,
+       66,
+       102,
+       146,
+       198,
+       258,
+       326,
+       402
+      ],
+      "td10": 1561,
+      "ps": "4^12.6^3",
+      "degree": 6,
+      "count": 1
+     }
+    ],
+    "signature": "1x[6 18 38 66 102 146 198 258 326 402]{4^12.6^3}",
+    "signature_cs": "1x[6 18 38 66 102 146 198 258 326 402]",
+    "td10": 1561.0,
+    "dimension": 3,
+    "method": "coordination sequences to 10 shells + point symbols, matched against the RCSR archive (ToposPro approach; independent implementation)",
+    "matches": [
+     "pcu"
+    ],
+    "matches_cs": [
+     "pcu",
+     "smd",
+     "sxd",
+     "tfs",
+     "vng"
+    ],
+    "reference_nets": 2930,
+    "name": "pcu",
+    "status": "agree",
+    "text": "Both methods give N = pcu."
+   },
+   "collisions": 0,
+   "canonical_edges": [
+    [
+     1,
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     -1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     -1
+    ]
+   ],
+   "n_vertices": 1,
+   "n_edges": 3,
+   "dimension": 3
+  }
+ ],
+ "symmetry_deviation_phi": 0.0,
+ "N_vertices": 8,
+ "N_edges": 24,
+ "N_symmetry_ops": 192,
+ "G_ops": 192,
+ "N_vertex_orbits": 1,
+ "N_edge_orbits": 1,
+ "edge_length_range": [
+  12.916,
+  12.916
+ ],
+ "Q_vertices": 2,
+ "Q_edges": 6,
+ "coordination": "(6)-c",
+ "genus": 5,
+ "periodicity": [
+  3
+ ],
+ "interpenetration": 1,
+ "candidate_net": [
+  "pcu"
+ ],
+ "coordination_sequences": [
+  {
+   "vertex": 1,
+   "cs": [
+    6,
+    18,
+    38,
+    66,
+    102,
+    146,
+    198,
+    258,
+    326,
+    402
+   ],
+   "td10": 1561
+  },
+  {
+   "vertex": 2,
+   "cs": [
+    6,
+    18,
+    38,
+    66,
+    102,
+    146,
+    198,
+    258,
+    326,
+    402
+   ],
+   "td10": 1561
+  }
+ ],
+ "vector_representation": [
+  [
+   1,
+   2,
+   -1,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   -1,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   -1,
+   1,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   -1,
+   1
+  ],
+  [
+   1,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   0,
+   1
+  ]
+ ],
+ "files": {
+  "adjacency": "MOF-5_IRMOF-1_Fm-3m_225_adjacency.txt",
+  "S_stl": "MOF-5_IRMOF-1_Fm-3m_225_S_vdW_volume.stl",
+  "vdWSur_stl": "MOF-5_IRMOF-1_Fm-3m_225_vdWSur_surface.stl",
+  "N_stl": "MOF-5_IRMOF-1_Fm-3m_225_N_net.stl",
+  "Q_png": "MOF-5_IRMOF-1_Fm-3m_225_Q_N_quotient_graph.png",
+  "Q_svg": "MOF-5_IRMOF-1_Fm-3m_225_Q_N_quotient_graph.svg",
+  "N_cif": "MOF-5_IRMOF-1_Fm-3m_225_N.cif",
+  "N_cif_P1": "MOF-5_IRMOF-1_Fm-3m_225_N_P1.cif",
+  "VN_json": "MOF-5_IRMOF-1_Fm-3m_225_V_N.json",
+  "VN_txt": "MOF-5_IRMOF-1_Fm-3m_225_V_N.txt",
+  "cgd": "MOF-5_IRMOF-1_Fm-3m_225_Q_N.cgd",
+  "Qmin_png": "MOF-5_IRMOF-1_Fm-3m_225_Q_N_minimal_cell.png",
+  "Gmax_cif": "MOF-5_IRMOF-1_Fm-3m_225_MSE_Pm-3m_221_N_MSE.cif",
+  "Gmax_stl": "MOF-5_IRMOF-1_Fm-3m_225_MSE_Pm-3m_221_N_MSE.stl",
+  "Gmax_Q_png": "MOF-5_IRMOF-1_Fm-3m_225_MSE_Pm-3m_221_Q_N.png",
+  "Gmax_png": "MOF-5_IRMOF-1_Fm-3m_225_MSE_Pm-3m_221_N_MSE.png",
+  "Gmax_json": "MOF-5_IRMOF-1_Fm-3m_225_MSE_Pm-3m_221_topology.json",
+  "Gmax_txt": "MOF-5_IRMOF-1_Fm-3m_225_MSE_Pm-3m_221_topology.txt",
+  "identification": "MOF-5_IRMOF-1_Fm-3m_225_identification.txt",
+  "N_json": "MOF-5_IRMOF-1_Fm-3m_225_N_net.json",
+  "S_png": "MOF-5_IRMOF-1_Fm-3m_225_S_vdW_volume.png",
+  "vdWSur_png": "MOF-5_IRMOF-1_Fm-3m_225_vdWSur_surface.png",
+  "N_png": "MOF-5_IRMOF-1_Fm-3m_225_N_net.png",
+  "summary": "MOF-5_IRMOF-1_Fm-3m_225_summary.json",
+  "log": "MOF-5_IRMOF-1_Fm-3m_225_log.txt",
+  "report_pdf": "MOF-5_IRMOF-1_Fm-3m_225_report.pdf"
+ },
+ "params": {
+  "spacing": 0.35,
+  "max_voxels": 12000000,
+  "radius_scale": 1.0,
+  "radii_override": {},
+  "remove_guests": true,
+  "remove_hydrogens": false,
+  "disorder": "first",
+  "min_occupancy": 0.0,
+  "symmetry": "auto",
+  "symprec": 0.1,
+  "bonding": "autocn",
+  "omega_min": 1.5,
+  "vdp_tol": 0.75,
+  "bond_tolerance": 0.45,
+  "cut_contacts": true,
+  "contact_bond_sep": 3,
+  "contact_depth": 0.6,
+  "collapse_sbu": true,
+  "min_edge": 2.0,
+  "collapse_radius": 0.0,
+  "keep_two_c": false,
+  "simple_graph": true,
+  "min_net_rank": 1,
+  "sym_tol": 1.0,
+  "mesh_step": 1,
+  "previews": true,
+  "report": true,
+  "cs_depth": 10,
+  "primitive_cell": "reduced",
+  "primitive_custom": "",
+  "primitive_origin": "",
+  "random_seed": 0,
+  "compute_gmax": true,
+  "archives": "",
+  "compute_tiling": true,
+  "max_ring": 12
+ },
+ "bonding": "autocn",
+ "coordination_numbers": {
+  "Zn": {
+   "4": 32
+  },
+  "O": {
+   "2": 96,
+   "4": 8
+  },
+  "C": {
+   "3": 192
+  },
+  "H": {
+   "1": 96
+  }
+ },
+ "symmetry_note": "space group from the CIF",
+ "primitive_cell": {
+  "mode": "reduced",
+  "basis_columns_conventional": [
+   [
+    0.5,
+    0.0,
+    -0.5
+   ],
+   [
+    0.0,
+    0.5,
+    -0.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.5
+   ]
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "basis_independence_check": true,
+ "strict_deconstruction": {
+  "vertices": 88,
+  "edges": 152,
+  "chi_solid": -64,
+  "chi_graph": -64,
+  "chi_surface": -128,
+  "ok": true,
+  "genus_per_primitive_cell": 17,
+  "genus_after_simplification": 5
+ },
+ "gmax": {
+  "symbol": "P m -3 m",
+  "short": "Pm-3m",
+  "number": 221,
+  "hall": "-P 4 2 3",
+  "point_group": "m-3m",
+  "n_ops_per_lattice_point": 48,
+  "cell": {
+   "a": 1.0,
+   "b": 1.0,
+   "c": 1.0,
+   "alpha": 90.0,
+   "beta": 90.0,
+   "gamma": 90.0
+  },
+  "cell_note": "maximum-symmetry (barycentric) embedding, scaled to mean edge length = 1",
+  "vertices_per_cell": 1,
+  "edges_per_cell": 3,
+  "transitivity": [
+   1,
+   1
+  ],
+  "density": 1.0,
+  "edge_length_range": [
+   1.0,
+   1.0
+  ],
+  "vertex_orbits": [
+   {
+    "orbit": 1,
+    "wyckoff": "1a",
+    "site_symmetry": "m-3m",
+    "coordination": 6,
+    "frac": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cs": [
+     6,
+     18,
+     38,
+     66,
+     102,
+     146,
+     198,
+     258,
+     326,
+     402
+    ],
+    "td10": 1561
+   }
+  ],
+  "edge_orbits": [
+   {
+    "orbit": 1,
+    "wyckoff": "3d",
+    "site_symmetry": "4/mm.m",
+    "length": 1.0,
+    "vertices": [
+     "V1",
+     "V1"
+    ],
+    "center": [
+     0.0,
+     0.5,
+     0.0
+    ]
+   }
+  ],
+  "symmetry_index_vs_G": 2.0,
+  "Q_vertices": 1,
+  "Q_edges": 3,
+  "vector_representation": [
+   [
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "tiling": {
+   "f": 1,
+   "t": 1,
+   "faces": [
+    {
+     "orbit": 1,
+     "ring_size": 4,
+     "per_cell": 3
+    }
+   ],
+   "tiles": [
+    {
+     "orbit": 1,
+     "per_cell": 1,
+     "faces": {
+      "4": 6
+     },
+     "symbol": "[4^6]"
+    }
+   ],
+   "tiling_symbol": "1[4^6]",
+   "v": 1,
+   "e": 1,
+   "ok": true,
+   "max_ring": 4,
+   "strong_ring_sizes": {
+    "4": 3
+   }
+  },
+  "transitivity4": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "identification": {
+   "component": 1,
+   "steps": [
+    {
+     "step": "Q_N of the crystal",
+     "text": "1 vertices and 3 edges in the chosen primitive cell of the crystal (labels in its basis a1, a2, a3)."
+    },
+    {
+     "step": "One copy of the net",
+     "text": "3-periodic. The cycle labels generate the whole lattice: one copy, labels unchanged up to a basis of rank 3.",
+     "matrix": {
+      "name": "L (rows = basis of the net's lattice, in a1 a2 a3)",
+      "value": [
+       [
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "step": "Barycentric placement",
+     "text": "Every vertex placed at the centre of gravity of its neighbours (exact rational coordinates). Stable: no two vertices coincide."
+    },
+    {
+     "step": "Minimal translation cell",
+     "text": "No extra translations: the cell of the net equals the crystal's primitive cell (for this copy).",
+     "matrix": {
+      "name": "P_min (rows = minimal basis, in the basis of the previous step)",
+      "value": [
+       [
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "0",
+        "0",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "step": "Canonical form (Systre key)",
+     "text": "48 candidate bases tried (ordered sets of 3 independent edge vectors at a vertex, or along a chain when no vertex has 3 independent edges); the lexicographically smallest breadth-first edge list starts at vertex 1 of the minimal graph. Vertices are renumbered in visiting order and edge labels are rewritten in the lattice basis spanned by the shifts.",
+     "key": "3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1"
+    },
+    {
+     "step": "Archive lookup",
+     "text": "Key found: N = pcu (RCSR (Systre archive))."
+    }
+   ],
+   "name": "pcu",
+   "key": "3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1",
+   "ok": true,
+   "correspondence": {
+    "T": [
+     [
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "T_integer": true,
+    "det_T": "1",
+    "vertices": [
+     {
+      "crystal": 1,
+      "minimal": 1,
+      "canonical": 1
+     }
+    ],
+    "edges": [
+     {
+      "crystal": [
+       1,
+       1,
+       0,
+       0,
+       1
+      ],
+      "canonical": [
+       1,
+       1,
+       -1,
+       0,
+       0
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       1,
+       0,
+       1,
+       0
+      ],
+      "canonical": [
+       1,
+       1,
+       0,
+       -1,
+       0
+      ],
+      "ok": true
+     },
+     {
+      "crystal": [
+       1,
+       1,
+       1,
+       0,
+       0
+      ],
+      "canonical": [
+       1,
+       1,
+       0,
+       0,
+       -1
+      ],
+      "ok": true
+     }
+    ],
+    "all_edges_mapped": true,
+    "note": "Row-vector convention: a lattice vector t (crystal primitive basis) has coordinates t T in the canonical basis; |det T| = number of canonical cells per crystal primitive cell. Rational entries appear only for interpenetrated nets (translations that exchange copies). Each crystal edge is mapped with the label of the kept copy plus the shifts of its end vertices."
+   },
+   "local": {
+    "classes": [
+     {
+      "cs": [
+       6,
+       18,
+       38,
+       66,
+       102,
+       146,
+       198,
+       258,
+       326,
+       402
+      ],
+      "td10": 1561,
+      "ps": "4^12.6^3",
+      "degree": 6,
+      "count": 1
+     }
+    ],
+    "signature": "1x[6 18 38 66 102 146 198 258 326 402]{4^12.6^3}",
+    "signature_cs": "1x[6 18 38 66 102 146 198 258 326 402]",
+    "td10": 1561.0,
+    "dimension": 3,
+    "method": "coordination sequences to 10 shells + point symbols, matched against the RCSR archive (ToposPro approach; independent implementation)",
+    "matches": [
+     "pcu"
+    ],
+    "matches_cs": [
+     "pcu",
+     "smd",
+     "sxd",
+     "tfs",
+     "vng"
+    ],
+    "reference_nets": 2930,
+    "name": "pcu",
+    "status": "agree",
+    "text": "Both methods give N = pcu."
+   },
+   "collisions": 0,
+   "canonical_edges": [
+    [
+     1,
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     -1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     -1
+    ]
+   ],
+   "n_vertices": 1,
+   "n_edges": 3,
+   "dimension": 3
+  },
+  "net_name": "pcu"
+ },
+ "minimal_cell": {
+  "vertices": 1,
+  "edges": 3,
+  "vector_representation": [
+   [
+    1,
+    1,
+    1,
+    -1,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    0,
+    -1
+   ],
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ]
+ }
+}

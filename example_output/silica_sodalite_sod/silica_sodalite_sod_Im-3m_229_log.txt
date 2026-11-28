@@ -1,0 +1,28 @@
+[   0.0s] reading CIF
+[   0.0s] read 2 asymmetric sites -> 36 atoms in the conventional cell
+[   0.0s] space group I m -3 m (No. 229), 96 operations incl. centring
+[   0.1s] 48 bonds perceived (AutoCN-style: Voronoi-Dirichlet faces, direct neighbours, solid angle >= 1.5% and d <= r_cov + r_cov + 0.75 A); coordination numbers: Si 4x12; O 2x24
+[   0.1s] bond-graph components by periodicity: {3: 1}
+[   0.1s] symmetry-compatible grid 26x26x26 (spacing 0.350 A)
+[   0.4s] S: vdW volume 392.8 A^3 (55.7% of cell); symmetry deviation of phi under G: 0.00e+00 A
+[   0.5s] vdWSur: area 303.2 A^2 per cell = 2533 m^2 g^-1 (framework mass 721.0 u per cell, density 1.698 g cm^-3); 7584 triangles; closed-mesh volume 389.9 A^3
+[   0.5s] separated non-bonded vdW contacts (0 voxels removed at contact necks)
+[   0.5s] deconstruction: periodic homotopic thinning of S ...
+[   0.5s] thinning converged after 6 sweeps; 158 skeleton voxels
+[   0.5s] raw skeleton graph: 12 vertices, 24 edges
+[   0.5s] homotopy certificate: chi(B) = -12 from the voxel solid, V - E = -12 from the strict skeleton graph: equal, the deconstruction is a homotopy equivalence; chi(van der Waals surface) = -24 per conventional cell
+[   0.5s] barycentric deconstruction: 0 finite inorganic SBU(s) per cell; 0 vertex identifications
+[   0.5s] simplification: 0 free ends collapsed, 0 short edges contracted, 0 small loops / 2-rings removed, 0 2-c vertices suppressed, 0 non-periodic pieces dropped
+[   0.5s] N: 12 vertices, 24 edges in the conventional cell
+[   0.5s] N retains 96/96 operations of G; 1 vertex orbit(s), 1 edge orbit(s)
+[   0.5s] primitive cell for Q_N: reduced (Lagrange-Gauss) primitive cell; basis (conventional fractional, columns) a1=[0.5, 0.5, 0.5] a2=[0.5, -0.5, -0.5] a3=[0.5, 0.5, -0.5], origin [0.0, 0.0, 0.0]
+[   0.6s] identification (component 1): Q_N of the crystal -> One copy of the net -> Barycentric placement -> Minimal translation cell -> Canonical form (Systre key) -> Archive lookup => N = sod
+[   0.6s] local topology (component 1): TD10 = 791.0; 1x 4-c {4^2.6^4} => sod [agree]
+[   0.6s] Q_N: 6 vertices, 12 edges (primitive cell, 2 lattice points/conv. cell); genus 7; periodicity [3]; 1 interpenetrating cop(y/ies); N = sod
+[   0.6s] basis-independence check (random primitive cell + origin): passed - same vertices, edges, genus, coordination sequences, interpenetration
+[   0.6s] maximum-symmetry embedding: barycentric placement + automorphism group of N
+[   0.7s] G_max = I m -3 m (No. 229); transitivity [1 1]; vertices: 12d (-4m.2, 4-c); edges: 24h (m.m2); |G_max|/|G| per vertex = 1
+[   0.9s] tiling: rings up to 4: 6 strong ring(s) per cell do not close space into finite tiles
+[   0.9s] tiling: rings up to 6: tiling 2[4^6.6^8], transitivity [1 1 2 1]
+[   1.7s] rendering preview images
+[   3.3s] PDF report written: silica_sodalite_sod_Im-3m_229_report.pdf

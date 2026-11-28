@@ -1,0 +1,357 @@
+{
+ "symbol": "P m -3 m",
+ "short": "Pm-3m",
+ "number": 221,
+ "hall": "-P 4 2 3",
+ "point_group": "m-3m",
+ "n_ops_per_lattice_point": 48,
+ "cell": {
+  "a": 1.0,
+  "b": 1.0,
+  "c": 1.0,
+  "alpha": 90.0,
+  "beta": 90.0,
+  "gamma": 90.0
+ },
+ "cell_note": "maximum-symmetry (barycentric) embedding, scaled to mean edge length = 1",
+ "vertices_per_cell": 1,
+ "edges_per_cell": 3,
+ "transitivity": [
+  1,
+  1
+ ],
+ "density": 1.0,
+ "edge_length_range": [
+  1.0,
+  1.0
+ ],
+ "vertex_orbits": [
+  {
+   "orbit": 1,
+   "wyckoff": "1a",
+   "site_symmetry": "m-3m",
+   "coordination": 6,
+   "frac": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cs": [
+    6,
+    18,
+    38,
+    66,
+    102,
+    146,
+    198,
+    258,
+    326,
+    402
+   ],
+   "td10": 1561
+  }
+ ],
+ "edge_orbits": [
+  {
+   "orbit": 1,
+   "wyckoff": "3d",
+   "site_symmetry": "4/mm.m",
+   "length": 1.0,
+   "vertices": [
+    "V1",
+    "V1"
+   ],
+   "center": [
+    0.0,
+    0.5,
+    0.0
+   ]
+  }
+ ],
+ "symmetry_index_vs_G": 2.0,
+ "Q_vertices": 1,
+ "Q_edges": 3,
+ "vector_representation": [
+  [
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   1,
+   0,
+   0
+  ]
+ ],
+ "tiling": {
+  "f": 1,
+  "t": 1,
+  "faces": [
+   {
+    "orbit": 1,
+    "ring_size": 4,
+    "per_cell": 3
+   }
+  ],
+  "tiles": [
+   {
+    "orbit": 1,
+    "per_cell": 1,
+    "faces": {
+     "4": 6
+    },
+    "symbol": "[4^6]"
+   }
+  ],
+  "tiling_symbol": "1[4^6]",
+  "v": 1,
+  "e": 1,
+  "ok": true,
+  "max_ring": 4,
+  "strong_ring_sizes": {
+   "4": 3
+  }
+ },
+ "transitivity4": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "identification": {
+  "component": 1,
+  "steps": [
+   {
+    "step": "Q_N of the crystal",
+    "text": "1 vertices and 3 edges in the chosen primitive cell of the crystal (labels in its basis a1, a2, a3)."
+   },
+   {
+    "step": "One copy of the net",
+    "text": "3-periodic. The cycle labels generate the whole lattice: one copy, labels unchanged up to a basis of rank 3.",
+    "matrix": {
+     "name": "L (rows = basis of the net's lattice, in a1 a2 a3)",
+     "value": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ]
+    }
+   },
+   {
+    "step": "Barycentric placement",
+    "text": "Every vertex placed at the centre of gravity of its neighbours (exact rational coordinates). Stable: no two vertices coincide."
+   },
+   {
+    "step": "Minimal translation cell",
+    "text": "No extra translations: the cell of the net equals the crystal's primitive cell (for this copy).",
+    "matrix": {
+     "name": "P_min (rows = minimal basis, in the basis of the previous step)",
+     "value": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ]
+    }
+   },
+   {
+    "step": "Canonical form (Systre key)",
+    "text": "48 candidate bases tried (ordered sets of 3 independent edge vectors at a vertex, or along a chain when no vertex has 3 independent edges); the lexicographically smallest breadth-first edge list starts at vertex 1 of the minimal graph. Vertices are renumbered in visiting order and edge labels are rewritten in the lattice basis spanned by the shifts.",
+    "key": "3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1"
+   },
+   {
+    "step": "Archive lookup",
+    "text": "Key found: N = pcu (RCSR (Systre archive))."
+   }
+  ],
+  "name": "pcu",
+  "key": "3 1 1 -1 0 0 1 1 0 -1 0 1 1 0 0 -1",
+  "ok": true,
+  "correspondence": {
+   "T": [
+    [
+     "0",
+     "0",
+     "-1"
+    ],
+    [
+     "0",
+     "-1",
+     "0"
+    ],
+    [
+     "-1",
+     "0",
+     "0"
+    ]
+   ],
+   "T_integer": true,
+   "det_T": "1",
+   "vertices": [
+    {
+     "crystal": 1,
+     "minimal": 1,
+     "canonical": 1
+    }
+   ],
+   "edges": [
+    {
+     "crystal": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "canonical": [
+      1,
+      1,
+      -1,
+      0,
+      0
+     ],
+     "ok": true
+    },
+    {
+     "crystal": [
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "canonical": [
+      1,
+      1,
+      0,
+      -1,
+      0
+     ],
+     "ok": true
+    },
+    {
+     "crystal": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "canonical": [
+      1,
+      1,
+      0,
+      0,
+      -1
+     ],
+     "ok": true
+    }
+   ],
+   "all_edges_mapped": true,
+   "note": "Row-vector convention: a lattice vector t (crystal primitive basis) has coordinates t T in the canonical basis; |det T| = number of canonical cells per crystal primitive cell. Rational entries appear only for interpenetrated nets (translations that exchange copies). Each crystal edge is mapped with the label of the kept copy plus the shifts of its end vertices."
+  },
+  "local": {
+   "classes": [
+    {
+     "cs": [
+      6,
+      18,
+      38,
+      66,
+      102,
+      146,
+      198,
+      258,
+      326,
+      402
+     ],
+     "td10": 1561,
+     "ps": "4^12.6^3",
+     "degree": 6,
+     "count": 1
+    }
+   ],
+   "signature": "1x[6 18 38 66 102 146 198 258 326 402]{4^12.6^3}",
+   "signature_cs": "1x[6 18 38 66 102 146 198 258 326 402]",
+   "td10": 1561.0,
+   "dimension": 3,
+   "method": "coordination sequences to 10 shells + point symbols, matched against the RCSR archive (ToposPro approach; independent implementation)",
+   "matches": [
+    "pcu"
+   ],
+   "matches_cs": [
+    "pcu",
+    "smd",
+    "sxd",
+    "tfs",
+    "vng"
+   ],
+   "reference_nets": 2930,
+   "name": "pcu",
+   "status": "agree",
+   "text": "Both methods give N = pcu."
+  },
+  "collisions": 0,
+  "canonical_edges": [
+   [
+    1,
+    1,
+    -1,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    -1
+   ]
+  ],
+  "n_vertices": 1,
+  "n_edges": 3,
+  "dimension": 3
+ },
+ "net_name": "pcu"
+}

@@ -1,0 +1,14 @@
+Clade (pyclade)
+Copyright 2026 Fernando J. Uribe-Romo, University of Central Florida
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes:
+ * a Python port of the canonical-key algorithm of Systre and the RCSR archive file
+   rcsr.arc, both from the Gavrog project by Olaf Delgado-Friedrichs (Apache License 2.0;
+   pyclade/data/GAVROG_LICENSE_Apache-2.0.txt). The archive data come from the Reticular
+   Chemistry Structure Resource (O'Keeffe, Peskov, Ramsden & Yaghi, Acc. Chem. Res. 2008,
+   41, 1782), free for research and education.
+ * three.js (MIT License), bundled in pyclade/static/vendor.
+
+Clade was written with the assistance of Claude (Anthropic).
