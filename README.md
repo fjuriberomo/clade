@@ -167,5 +167,7 @@ python3 tests/test_examples.py      # Systre keys, local invariants, natural til
 
 ## How to cite
 
-F. J. Uribe-Romo and J. Furst, *Crystal topology II. Mathematical foundations* (in preparation), and
+Uribe-Romo, F. J., Furst, J.I. (2025). Crystal Topology for the Study and Design of Metal-Organic and Covalent-Organic 
+Frameworks. In: Bu, XH., Ma, S. (eds) Handbook of Metal-Organic Frameworks. Springer, Singapore. 
+doi: 10.1007/978-981-99-8242-4_41-1, and
 the Clade repository. See `CITATION.cff`.
